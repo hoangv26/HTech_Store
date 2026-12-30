@@ -1,0 +1,12 @@
+anker.svg https://upload.wikimedia.org/wikipedia/commons/7/75/Anker_Innovations_logo.svg
+aoc.svg https://upload.wikimedia.org/wikipedia/commons/d/d2/Aoc_international_logo.svg
+hmd.png https://upload.wikimedia.org/wikipedia/commons/9/98/HMD_Global_logo_2024.png
+infinix.svg https://upload.wikimedia.org/wikipedia/commons/e/e0/Infinix_logo.svg
+zte.svg https://upload.wikimedia.org/wikipedia/commons/2/20/ZTE-logo.svg
+realme.png https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Realme_2024_logo.svg/250px-Realme_2024_logo.svg.png
+poco.png https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Poco_Logo_Transparent.png/250px-Poco_Logo_Transparent.png
+tecno.png https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tecno_Mobile_logo.svg/250px-Tecno_Mobile_logo.svg.png
+keychron.png https://www.keychron.com/cdn/shop/files/Keychron-logo_cd411b38-300d-493c-b3ef-918c81b20742.png
+logitech.png https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Logitech_logo.svg/250px-Logitech_logo.svg.png
+nothing.png https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Nothing.svg/250px-Nothing.svg.png
+SVG icons from Simple Icons 16.42.0 https://simpleicons.org/ (see LICENSE.md)

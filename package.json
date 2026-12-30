@@ -1,0 +1,13 @@
+{
+  "name": "techpulse-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web bán hàng công nghệ / điện tử tích hợp AI (React + Vite + Tailwind + Node.js + SQLite)",
+  "scripts": {
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server run start",
+    "seed": "npm --prefix server run seed"
+  }
+}

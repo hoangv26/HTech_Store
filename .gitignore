@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+dist/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+server/.env
+
+# Local SQLite database (contains runtime data, orders, API keys & SMTP credentials)
+server/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
